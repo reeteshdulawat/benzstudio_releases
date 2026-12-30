@@ -1,1 +1,2 @@
-# benzstudio_releases
+# BenzStudio Releases
+Official Windows releases for BenzStudio.
